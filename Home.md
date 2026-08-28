@@ -1,3 +1,3 @@
 # **FOR-120** **Welcome**
 
-Welcome to LSwift's FOR-120 Welcome! This page will have notes, labs, coursework, deliverables, and any relevant material associated with Champlain College FOR-120: Introduction to Digital Forensics. 
+This is LSwift's GitHub Wiki for Champlain College FOR-120: Introduction to Digital Forensics. You will find my resources, notes, labs, deliverables, and other materials associated with the course. 
