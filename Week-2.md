@@ -1,7 +1,7 @@
 ## **Image Formats**
 
 Compare image formats: Raw images (dd), EnCase (E01), FTK SMART, and the Advanced Forensic Format (AFF).
-See notes (https://docs.google.com/document/d/1K0iwC7c8hcQyrDwPIHBt00InPdtMz0opRsCh7vPqzEo/edit?usp=sharing)
+[See notes](https://docs.google.com/document/d/1K0iwC7c8hcQyrDwPIHBt00InPdtMz0opRsCh7vPqzEo/edit?usp=sharing)
 
 How to view metadata details in FTK Imager
 1. File > Add Evidence, and change bottom side panel to Properties
@@ -11,7 +11,7 @@ How to view metadata details in FTK Imager
 2. Take raw image of evidence 1 two times in a row.
 3. Take E01 image of evidence Fat32 two times in a row.
 4. Compare hashes with HashMyFiles
-Completed lab: (https://docs.google.com/document/d/1WlsrcKHSScpOvXBJ0TbsT5cWfetOgb9c/edit?usp=sharing&ouid=105433708443993343912&rtpof=true&sd=true)
+[Completed lab](https://docs.google.com/document/d/1WlsrcKHSScpOvXBJ0TbsT5cWfetOgb9c/edit?usp=sharing&ouid=105433708443993343912&rtpof=true&sd=true)
 
 
 
