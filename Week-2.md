@@ -6,6 +6,12 @@ See notes (https://docs.google.com/document/d/1K0iwC7c8hcQyrDwPIHBt00InPdtMz0opR
 How to view metadata details in FTK Imager
 1. File > Add Evidence, and change bottom side panel to Properties
 
+**Lab** **2.1**
+1. Attach VHDs from Lab 1
+2. Take raw image of evidence 1 two times in a row.
+3. Take E01 image of evidence Fat32 two times in a row.
+4. Compare hashes with HashMyFiles
+Completed lab: (https://docs.google.com/document/d/1WlsrcKHSScpOvXBJ0TbsT5cWfetOgb9c/edit?usp=sharing&ouid=105433708443993343912&rtpof=true&sd=true)
 
 
 
