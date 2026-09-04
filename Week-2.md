@@ -13,6 +13,8 @@ How to view metadata details in FTK Imager
 4. Compare hashes with HashMyFiles
 [Completed lab](https://docs.google.com/document/d/1WlsrcKHSScpOvXBJ0TbsT5cWfetOgb9c/edit?usp=sharing&ouid=105433708443993343912&rtpof=true&sd=true)
 
+## **Digital** **Evidence** **Acquisition**
+[Notes](https://docs.google.com/document/d/10a2M_U0f3gXX2b487UchPLs9mghXGttzOTAYJssCSqI/edit?usp=drive_link)
 
 
 
