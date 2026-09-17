@@ -2,7 +2,7 @@
 
 Compare image formats: Raw images (dd), EnCase (E01), FTK SMART, and the Advanced Forensic Format (AFF).
 
-# Most common formats:
+### Most common formats:
 1. Raw Images (dd)
 *   Bit-by-bit copy from evidence source
 *   Exact same size as source evidence (even if the drive contains little data-so even empty space). Exception is ‘targeted image’ 
@@ -21,7 +21,7 @@ Compare image formats: Raw images (dd), EnCase (E01), FTK SMART, and the Advance
 
 _slack_ _space:_ _space_ _that_ _cannot_ _be_ _used_ 
 
-# Missing from desired forensic features:
+### Missing from desired forensic features:
 * Cryptographic hashing
 * Improved error handling
 * Logging
