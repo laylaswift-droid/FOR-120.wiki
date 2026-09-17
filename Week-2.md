@@ -1,7 +1,34 @@
 ## **Image Formats**
 
 Compare image formats: Raw images (dd), EnCase (E01), FTK SMART, and the Advanced Forensic Format (AFF).
-[See notes](https://docs.google.com/document/d/1K0iwC7c8hcQyrDwPIHBt00InPdtMz0opRsCh7vPqzEo/edit?usp=sharing)
+
+# Most common formats:
+1. Raw Images (dd)
+*   Bit-by-bit copy from evidence source
+*   Exact same size as source evidence (even if the drive contains little data-so even empty space). Exception is ‘targeted image’ 
+*   Contains no additional metadata information about the image file itself (no name, size, timestamps, and other information in the image’s own inode)
+2. EnCase EWF (E01)
+* Proprietary format from EnCase
+* Supports many features (metadata, compression, encryption, hashing, and split files)
+* Forensic file formats are sometimes called evidence containers
+* Metadata details: hashes, drive geometry (bytes/sectors, sector count), timestamps, case information, etc. (slide 6 from Image Formats & Evidence Acquisition slideshow)
+3. FTK SMART
+* Also, proprietary format from AccessData
+* Supports many features: metadata, compression, encryption, hashing, and split files
+4. The Advanced Forensic Format (AFF)
+* Includes all the same things as forensic format PLUS additional encryption
+* Open-source! An extensible file format for storing disk images and associated metadata.
+
+_slack_ _space:_ _space_ _that_ _cannot_ _be_ _used_ 
+
+# Missing from desired forensic features:
+* Cryptographic hashing
+* Improved error handling
+* Logging
+* Performance enhancements (compression)
+* Verification checking
+* Progress monitoring (may take hours!)
+
 
 How to view metadata details in FTK Imager
 1. File > Add Evidence, and change bottom side panel to Properties
