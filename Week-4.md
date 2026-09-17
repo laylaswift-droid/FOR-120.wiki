@@ -20,4 +20,5 @@
 * To interpret the data properly, the computer should not be able to recognize and read this format if the computer does not recognize the format, it will return errors.
 * Forcing your computer to work with corrupted  or unrecognizable formats will cause it to write data incorrectly, possibly rendering unrecoverable all the files stored on the media.
 
+### Lab 2.5: Demonstrates different types of images and also different imaging tools
 [Lab 2.5](https://docs.google.com/document/d/113FSKN-R-lZdUlxVP-43anrscpWzqGqp/edit?usp=drive_link&ouid=105433708443993343912&rtpof=true&sd=true)
